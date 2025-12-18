@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Scooters Service | Черненко & Федусяк</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="brand">⚡ E-Scooter <span>UA</span></div>
+        <div class="balance-section">
+            <div class="balance-display" id="balance">Баланс: 150.00 грн</div>
+            <button class="btn-topup" onclick="topUpBalance()">💰 Поповнити</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="map-section">
+            <div class="map-overlay">
+                <h3>Інтерактивна карта (Google Maps API)</h3>
+                <p>📍 Ваша локація: Львів, вул. Університетська 1</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn-qr" onclick="scanQR()">📸 Сканувати QR-код</button>
+            <button class="btn-filter" onclick="renderScooters('all')">Всі самокати</button>
+            <button class="btn-filter" onclick="renderScooters('available')">Тільки вільні</button>
+        </div>
+
+        <h2>🛴 Доступні самокати поруч</h2>
+        <div class="grid" id="scooter-grid"></div>
+    </main>
+
+    <footer>
+        <h3>Виконав Черненко Ілля, Федусяк Василь</h3>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
